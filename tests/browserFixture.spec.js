@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test.describe("Continue on Failure Suite", () => {
+test.describe("Continue on Failure Suite-edited", () => {
   test.describe.configure({ mode: "serial" });
   let sharedPage;
 
